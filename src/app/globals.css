@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-warm-white: #FAF7F3;
+  --color-soft-ivory: #F0E8DE;
+  --color-powder-pink: #E2CAC0;
+  --color-rose-dust: #CAB0A8;
+  --color-stone-nude: #A89088;
+  --color-warm-sand: #D8D0C0;
+  --color-pale-sage: #B8C4AE;
+  --color-champagne-cream: #E8DECE;
+  --color-deep-earth: #1E1A18;
+  --color-warm-umber: #6C5C54;
+  --color-stone-mist: #A89888;
+  
+  --font-en: var(--font-plus-jakarta-sans), system-ui, sans-serif;
+  --font-ar: var(--font-ibm-plex-sans-arabic), system-ui, sans-serif;
+}
+
+:root {
+  --background: #FAF7F3;
+  --foreground: #1E1A18;
+}
+
+html {
+  background-color: var(--color-warm-white);
+  color: var(--color-deep-earth);
+  scroll-behavior: auto; /* Handled by Lenis */
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 2px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF7F3;
+}
+::-webkit-scrollbar-thumb {
+  background: #CAB0A8;
+  border-radius: 1px;
+}
+
+/* Smooth Scrolling with Lenis */
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+/* Custom Cursor Styles */
+.cursor-active .cur-ring {
+  transform: translate(-50%, -50%) scale(1.6);
+  background-color: rgba(226, 202, 192, 0.15);
+  border-color: #CAB0A8;
+}
+
+/* Base resets & typography */
+body {
+  background-color: #FAF7F3;
+  color: #1E1A18;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.ar-mode {
+  direction: rtl;
+}
+
+/* GSAP/Framer clip-path animations helper */
+.clip-reveal {
+  clip-path: inset(0 100% 0 0);
+  transition: clip-path 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.clip-reveal.active {
+  clip-path: inset(0 0 0 0);
+}
+
+/* Decorative grid backdrop */
+.grid-backdrop {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(30, 26, 24, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(30, 26, 24, 0.02) 1px, transparent 1px);
+}
