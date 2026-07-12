@@ -17,13 +17,13 @@ export default function LaunchPlan() {
         ? [
             'Finalize logo concept designs and brief external calligrapher.',
             'Order rigid boxes, cotton ribbons, and handmade wax seal tools.',
-            'Execute 3-day brand photography shoot in Qatif oasis.',
+            'Execute 3-day brand photography shoot in Saihat coastal groves.',
             'Launch website holding page and set up premium email channels.'
           ]
         : [
             'الاستقرار على الشعار وإرسال خطوط الخط العربي للخطاطين.',
             'طلب صناديق الهدايا الفاخرة، الأشرطة المنسوجة، وأختام الشمع.',
-            'بدء جلسات تصوير الهوية البصرية لمدة ٣ أيام في بساتين القطيف.',
+            'بدء جلسات تصوير الهوية البصرية لمدة ٣ أيام في بساتين سيهات الساحلية.',
             'إطلاق الصفحة التعريفية للموقع وتفعيل حسابات البريد الإلكتروني.'
           ]
     },

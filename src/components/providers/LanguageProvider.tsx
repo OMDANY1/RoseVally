@@ -13,7 +13,7 @@ interface LanguageContextProps {
 const translations: Record<Language, Record<string, string>> = {
   en: {
     // Nav
-    'nav.qatif': 'القطيف',
+    'nav.qatif': 'Saihat',
     'nav.strategy': 'Strategy',
     'nav.identity': 'Identity',
     'nav.territories': 'Territories',
@@ -23,17 +23,17 @@ const translations: Record<Language, Record<string, string>> = {
     'hero.eyebrow': 'Luxury Contemporary Floral Design House',
     'hero.title1': 'Valley',
     'hero.title2': 'Rose',
-    'hero.loc': 'Qatif · Eastern Province · Saudi Arabia',
+    'hero.loc': 'Saihat · Qatif · Eastern Province · Saudi Arabia',
     'hero.chapters': 'Chapters',
     'hero.territories': 'Creative Territories',
     'hero.concepts': 'Logo Concepts',
     // Manifesto
     'manifesto.quote': '"Not a flower shop. A design house rooted in the oldest soil of Arabia."',
     // Qatif
-    'qatif.title': 'The Spirit of Qatif',
-    'qatif.sub': 'Where Brand DNA Becomes Mythology',
-    'qatif.intro': 'Qatif is not a backdrop. It is the source material. For Valley Rose to become a truly distinctive brand, it must draw from the specific, the poetic, and the historically profound nature of this city — Arabia\'s ancient garden.',
-    'qatif.statement': '"Valley Rose carries Qatif\'s DNA without wearing it as costume. The roots are invisible — but they determine everything."',
+    'qatif.title': 'Rooted in Saihat, Qatif',
+    'qatif.sub': 'Where the Garden Meets the Gulf',
+    'qatif.intro': 'Saihat, nestled within the ancient agricultural oasis of Qatif along the Arabian Gulf, is our source material. Valley Rose draws its visual intelligence from this meeting point of fertile land and tidal movement — where palm groves meet coastlines, and quiet spring waters flow into reflective seas.',
+    'qatif.statement': '"Valley Rose carries the quiet rhythm of the Saihat coast and the fertile heritage of Qatif. The tide and the soil are invisible — but they determine every form."',
     // Market
     'market.title': 'Market Intelligence',
     'market.sub': 'Research · Competitive Analysis · Blue Ocean',
@@ -54,8 +54,8 @@ const translations: Record<Language, Record<string, string>> = {
     'strategy.positioning.label': 'Positioning Statement',
     'strategy.positioning.quote': 'For the discerning residents of the Eastern Province and GCC who believe that beauty is a form of respect — Valley Rose is the luxury floral design house that transforms every occasion into an enduring memory, through arrangements of singular artistry, rooted in Saudi heritage and expressed in a contemporary luxury language.',
     // Chapters
-    'chapter.01.title': 'Brand Vision & Spirit of Qatif',
-    'chapter.01.sub': 'Chapter 01 / The Roots of Arabia',
+    'chapter.01.title': 'Brand Vision & The Spirit of Saihat, Qatif',
+    'chapter.01.sub': 'Chapter 01 / Where the Garden meets the Gulf',
     'chapter.02.title': 'Market Insights & Strategy',
     'chapter.02.sub': 'Chapter 02 / The Intelligence Grid',
     'chapter.03.title': 'Creative Territories',
@@ -73,7 +73,7 @@ const translations: Record<Language, Record<string, string>> = {
   },
   ar: {
     // Nav
-    'nav.qatif': 'القطيف',
+    'nav.qatif': 'سيهات',
     'nav.strategy': 'الرؤية الاستراتيجية',
     'nav.identity': 'الهوية البصرية',
     'nav.territories': 'المناطق الإبداعية',
@@ -83,23 +83,23 @@ const translations: Record<Language, Record<string, string>> = {
     'hero.eyebrow': 'دار فنية معاصرة لتصميم وتنسيق الزهور النادرة',
     'hero.title1': 'وادي',
     'hero.title2': 'الورد',
-    'hero.loc': 'القطيف · المنطقة الشرقية · المملكة العربية السعودية',
+    'hero.loc': 'سيهات · القطيف · المنطقة الشرقية · المملكة العربية السعودية',
     'hero.chapters': 'فصلاً استراتيجياً',
     'hero.territories': 'مناطق إبداعية ملهمة',
     'hero.concepts': 'مفاهيم شعار استثنائية',
     // Manifesto
     'manifesto.quote': '«لسنا مجرد متجر زهور؛ بل دار فنية للتصميم، تمتد جذورها في أعرق واحات الجزيرة العربية وتتلاقى مع آفاق الحاضر.»',
     // Qatif
-    'qatif.title': 'روح القطيف وأصالتها',
-    'qatif.sub': 'حيث يتحول جوهر الهوية المحلية إلى فلسفة بصرية ملهمة',
-    'qatif.intro': 'ليست القطيف مجرد خلفية جغرافية، بل هي مهد الإلهام ومصدر الهوية. لكي يحفر "وادي الورد" اسمه في عالم الفخامة، كان لزاماً عليه أن يستلهم من شاعرية واحاتها القديمة وينابيعها الغزيرة لتولد علامة استثنائية.',
-    'qatif.statement': '«يحمل "وادي الورد" روح القطيف في أدق تفاصيل هويته دون تكلّف؛ فالجذور وراء الأثر غير مرئية، ولكنها هي ما يمنح الحياة لكل إبداع.»',
+    'qatif.title': 'أصالة سيهات والقطيف',
+    'qatif.sub': 'حيث تلتقي الحديقة بالخليج العربي',
+    'qatif.intro': 'سيهات، الوافرة بالخضرة على امتداد واحة القطيف التاريخية والمطلة على مياه الخليج العربي، ليست مجرد إطار جغرافي بل هي منطلق الهامنا. يستمد «وادي الورد» هويته البصرية من هذا التلاقي البديع بين بساتين النخيل الوارفة وإيقاع المد والجزر الساحلي — حيث تندمج عراقة الأرض مع انسيابية البحر ونقاء اللؤلؤ.',
+    'qatif.statement': '«يحمل "وادي الورد" الإيقاع الهادئ لسواحل سيهات والعمق العريق لواحات القطيف؛ فالمد والتربة عنصران كامنان وراء الأثر، يمنحان الحياة لكل تكوين إبداعي.»',
     // Market
     'market.title': 'الذكاء السوقي والبحوث',
     'market.sub': 'البحوث والتحليل التنافسي ورؤية المحيط الأزرق',
     'market.box1': 'حجم سوق الهدايا في السعودية',
     'market.box2': 'النمو السنوي لقطاع الزهور الفاخرة',
-    'market.box3': 'من المتلقين يصورون التغليف قبل فتحه لمشاركته',
+    'market.box3': 'من المتلقين يصور التغليف قبل فتحه لمشاركته',
     'market.box4': 'متوسط ميزانية زهور الزفاف الفاخرة',
     'market.ocean.label': 'رؤية المحيط الأزرق الاستراتيجية',
     'market.ocean.quote': 'تخلو المنطقة الشرقية، والخليج العربي عموماً، من علامة تجارية فاخرة للزهور تدمج بين معايير الفخامة البصرية العالمية والعمق الثقافي والوطني الأصيل. هنا يبرز "وادي الورد" كفئة مبتكرة وفريدة.',
@@ -114,8 +114,8 @@ const translations: Record<Language, Record<string, string>> = {
     'strategy.positioning.label': 'بيان التموضع الاستراتيجي',
     'strategy.positioning.quote': 'للنخبة ومتذوقي الجمال في المنطقة الشرقية ودول الخليج الذين يرون في الجمال شكلاً من أشكال الاحترام والتقدير — "وادي الورد" هو دار التصميم الزهري الفاخرة التي تحول كل مناسبة إلى ذكرى خالدة، عبر تنسيقات فنية نادرة متجذرة في التراث الأصيل ومصاغة بلغة الفخامة المعاصرة.',
     // Chapters
-    'chapter.01.title': 'الرؤية وفلسفة التأسيس القطيفية',
-    'chapter.01.sub': 'الفصل الأول / عراقة الجذور والامتداد الثقافي',
+    'chapter.01.title': 'الرؤية وفلسفة التأسيس: سيهات والقطيف',
+    'chapter.01.sub': 'الفصل الأول / حيث تلتقي الحديقة بالخليج',
     'chapter.02.title': 'دراسة السوق ومصفوفة التموضع',
     'chapter.02.sub': 'الفصل الثاني / قراءة السوق والذكاء التنافسي',
     'chapter.03.title': 'التوجهات الإبداعية والمزاج الفني',

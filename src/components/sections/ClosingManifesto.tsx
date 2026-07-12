@@ -70,7 +70,10 @@ export default function ClosingManifesto() {
           transition={{ duration: 1, delay: 0.6 }}
           className="text-[10px] uppercase tracking-widest text-[#E8DECE]/40 font-light mt-4"
         >
-          Qatif · Eastern Province · Kingdom of Saudi Arabia
+          {lang === 'en' 
+            ? 'Saihat · Qatif · Eastern Province · Kingdom of Saudi Arabia'
+            : 'سيهات · القطيف · المنطقة الشرقية · المملكة العربية السعودية'
+          }
         </motion.span>
       </div>
     </section>

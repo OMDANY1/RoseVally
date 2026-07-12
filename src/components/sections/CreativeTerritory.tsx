@@ -8,13 +8,13 @@ import Image from 'next/image';
 
 export default function CreativeTerritory() {
   const { lang, t } = useLang();
-  // Common fade reveals
+  // Common fade reveals with Tidal Motion curve (rises slowly, suspends, settles gently)
   const revealUp = {
-    hidden: { opacity: 0, y: 40 },
+    hidden: { opacity: 0, y: 35 },
     visible: {
       opacity: 1,
       y: 0,
-      transition: { duration: 1.2, ease: [0.16, 1, 0.3, 1] as const },
+      transition: { duration: 1.6, ease: [0.25, 1, 0.5, 1] as const },
     },
   };
 
@@ -22,7 +22,7 @@ export default function CreativeTerritory() {
     hidden: {},
     visible: {
       transition: {
-        staggerChildren: 0.12,
+        staggerChildren: 0.18,
       },
     },
   };
@@ -124,23 +124,28 @@ export default function CreativeTerritory() {
               <motion.div variants={revealUp} className="flex flex-col gap-2">
                 <div className="flex items-center gap-3">
                   <h3 className={`text-3xl md:text-4xl font-light text-deep-earth ${lang === 'ar' ? 'font-ar text-right' : ''}`}>
-                    النبع — Al-Nab&apos;a
+                    {lang === 'en' ? 'الحديقة الساحلية — The Coastal Garden' : 'الحديقة الساحلية — The Coastal Garden'}
                   </h3>
                   <span className="text-[9px] uppercase tracking-widest bg-powder-pink/50 text-deep-earth px-2 py-0.5 font-medium">Selected</span>
                 </div>
-                <span className="text-xs uppercase tracking-[0.2em] text-stone-mist">The Spring</span>
+                <span className="text-xs uppercase tracking-[0.2em] text-stone-mist">
+                  {lang === 'en' ? 'Garden × Tide × Pearl' : 'الحديقة والمد واللؤلؤ'}
+                </span>
               </motion.div>
 
               <motion.p variants={revealUp} className="text-sm font-light text-warm-umber leading-relaxed">
                 {lang === 'en'
-                  ? 'Echoing Qatif\'s artesian springs. Water rising naturally without effort. This is our quiet luxury reference: stillness with depth, immaculate light, and material precision.'
-                  : 'يردد صدى عيون الماء الارتوازية بالقطيف. ماء ينبع ويتدفق بشكل طبيعي دون جهد. هذا هو جوهر الفخامة الهادئة لدينا: سكون يحمل عمقاً شاعرياً، ضوء نقي ودقة متناهية.'
+                  ? "A visual world shaped by the quiet meeting of botanical growth and tidal movement. Inspired by Saihat's coastal springs, combining the deep rootedness of palm groves with the luminous reflection and rhythmic flow of the Gulf."
+                  : 'محيط بصري يتشكل عند ملتقى النمو النباتي وحركة المد الهادئة. مستوحى من واحات سيهات الساحلية وينابيعها، ليجمع بين عمق بساتين النخيل والبريق العاكس لسطح مياه الخليج المنساب.'
                 }
               </motion.p>
 
               {/* Keywords */}
               <motion.div variants={revealUp} className="flex flex-wrap gap-2">
-                {['Stillness', 'Luminous', 'Pure', 'Reflective', 'Precise'].map((kw) => (
+                {(lang === 'en' 
+                  ? ['Tidal Flow', 'Pearl Luster', 'Reflection', 'Translucency', 'Rootedness']
+                  : ['حركة المد', 'بريق اللؤلؤ', 'انعكاس الضوء', 'نقاء التكوين', 'عراقة الجذور']
+                ).map((kw) => (
                   <span key={kw} className="text-[10px] uppercase tracking-wider text-warm-umber border border-deep-earth/5 bg-warm-white/40 px-3 py-1">
                     {kw}
                   </span>
@@ -151,7 +156,7 @@ export default function CreativeTerritory() {
               <motion.div variants={revealUp} className="flex flex-col gap-3">
                 <span className="text-[10px] uppercase tracking-widest text-stone-mist font-medium">Color Palette</span>
                 <div className="flex gap-1.5">
-                  {['#FAF7F3', '#F0E8DE', '#E2CAC0', '#CAB0A8', '#A89088'].map((color) => (
+                  {['#FAF7F3', '#E2CAC0', '#CBDCD8', '#DFD7C7', '#A2B097'].map((color) => (
                     <div key={color} className="w-8 h-8 border border-deep-earth/5" style={{ backgroundColor: color }} title={color} />
                   ))}
                 </div>

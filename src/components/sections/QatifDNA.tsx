@@ -19,32 +19,32 @@ export default function QatifDNA() {
 
   const dnaItems = [
     {
-      arSymbol: 'النخلة',
-      title: lang === 'en' ? 'The Palm Grove' : 'بستان النخيل',
+      arSymbol: 'الساحل',
+      title: lang === 'en' ? 'The Coastal Palm' : 'النخلة الساحلية',
       desc: lang === 'en' 
-        ? 'Qatif\'s date palm groves are among the oldest continuously cultivated landscapes in Arabia. Their geometry — repeating verticals and filtered light — becomes a design language.' 
-        : 'بساتين نخيل القطيف من أقدم المشاهد الطبيعية المزروعة باستمرار في الجزيرة العربية. هندستها — الخطوط العمودية المتكررة والضوء المصفى — تصبح لغة تصميم.',
+        ? "Saihat's coastal palm groves represent the fertile lung of the Qatif oasis. Their vertical geometry meets the horizontal Gulf tide, defining our brand's structured organic layouts." 
+        : 'تمثل بساتين النخيل الساحلية في سيهات امتداداً لواحة القطيف. يلتقي شموخها الرأسي مع امتداد أفق الخليج، ليصنع التوازن الهندسي لهويتنا البصرية.',
     },
     {
-      arSymbol: 'العيون',
-      title: lang === 'en' ? 'The Natural Springs' : 'العيون الطبيعية',
+      arSymbol: 'اللؤلؤ',
+      title: lang === 'en' ? 'Pearl Luster' : 'نقاء اللؤلؤ',
       desc: lang === 'en' 
-        ? 'Fed by underground artesian springs, water rises without effort. This is our brand metaphor: beauty that emerges naturally, reflecting depth, stillness and quiet abundance.' 
-        : 'تُغذى القطيف بالينابيع الارتوازية — الماء يرتفع من الأعماق دون جهد ودون قوة. هذه استعارة علامتنا: الجمال الذي ينبثق بشكل طبيعي، ليعكس العمق والهدوء والوفرة.',
+        ? "Saihat's heritage of pearl diving inspires our search for rarity and light — representing concentric layered growth, iridescent reflections, and quiet luxury." 
+        : 'تاريخ سيهات العريق في صيد واستخراج اللؤلؤ يلهمنا بالبحث عن النقاء والندرة؛ تكوين دائري يرمز للنمو الصبور وانعكاسات الضوء الطبيعية.',
     },
     {
-      arSymbol: 'الظل',
-      title: lang === 'en' ? 'Shadow & Light' : 'الظل والنور',
+      arSymbol: 'المد',
+      title: lang === 'en' ? 'Tidal Rhythm' : 'إيقاع المد والجزر',
       desc: lang === 'en' 
-        ? 'The interplay of dappled light through palm fronds onto stone and water. Shadow is not absence — it is texture, depth, and rest. We use shadow as a design material.' 
-        : 'تلاعب الضوء المرقش عبر السعف على الحجر أو الماء. الظل ليس غياباً — إنه نسيج وعمق وراحة. نستخدم الظل كمادة تصميم أساسية.',
+        ? 'The slow rise and recede of the Gulf waters. We translate this natural cadence into visual breath, generous whitespace, and organic animation timing.' 
+        : 'الانسياب الهادئ لحركة المد والجزر على سواحل سيهات. نترجم هذا التسامي الطبيعي إلى مساحات بيضاء ووثبات حركية بالغة النعومة والانسياب.',
     },
     {
-      arSymbol: 'الأرض',
-      title: lang === 'en' ? 'Agricultural Heritage' : 'الإرث الزراعي',
+      arSymbol: 'النبع',
+      title: lang === 'en' ? 'Spring Reflections' : 'صفاء الانعكاس',
       desc: lang === 'en' 
-        ? 'Centuries of cultivating pomegranates, citrus, and roses. Valley Rose inherits this legacy, positioning ourselves not as decorators, but as cultivators.' 
-        : 'قرون من زراعة الرمان والحمضيات والورود. يرث وادي الورد هذا الإرث الزراعي، لنضع أنفسنا كمزارعين ومصممين، وليس مجرد منسقين.',
+        ? 'Inspired by oasis artesian springs flowing coastal-ward. Water as a design element — reflecting sky and palms, introducing transparency and depth.' 
+        : 'مستوحى من ينابيع الواحة الجارية نحو الساحل. نستخدم صفاء الماء كعنصر تعبيري يعكس النور، مانحاً تجربة العلامة شفافية وعمقاً.',
     },
   ];
 
