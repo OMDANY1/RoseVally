@@ -9,6 +9,7 @@ import Services from '@/components/sections/Services';
 import EditorialGallery from '@/components/sections/EditorialGallery';
 import CreativeTerritory from '@/components/sections/CreativeTerritory';
 import ColorSystem from '@/components/sections/ColorSystem';
+import LogoSketch from '@/components/sections/LogoSketch';
 import LogoConcepts from '@/components/sections/LogoConcepts';
 import Personas from '@/components/sections/Personas';
 import Packaging from '@/components/sections/Packaging';
@@ -64,8 +65,9 @@ export default function Home() {
           titleKey="chapter.04.title"
           subtitleKey="chapter.04.sub"
         />
-        <ColorSystem />
+        <LogoSketch />
         <LogoConcepts />
+        <ColorSystem />
         <Packaging />
 
         {/* Chapter 05: Target Audience & Concierge Experience */}
